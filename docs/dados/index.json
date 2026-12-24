@@ -1,5 +1,14 @@
 [
   {
+    "data_iso": "2026-12-24",
+    "data": "24/12/2026",
+    "so_licitacao": false,
+    "total": 2381,
+    "arquivo_json": "2026-12-24.json",
+    "arquivo_xlsx": "2026-12-24.xlsx",
+    "gerado_em": "2026-12-24T18:38:20.577497+00:00"
+  },
+  {
     "data_iso": "2026-11-23",
     "data": "23/11/2026",
     "so_licitacao": false,
